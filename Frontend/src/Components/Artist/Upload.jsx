@@ -274,8 +274,8 @@ function Upload() {
                                     <button
                                         type="button"
                                         onClick={removeFile}
-                                        className="ml-1 flex size-9 shrink-0 items-center justify-center rounded-lg text-zinc-500 transition hover:bg-red-500/10 hover:text-red-400"
-                                        aria-label="Remove selected file"
+                                        className={`ml-1 flex size-9 shrink-0 items-center justify-center rounded-lg text-zinc-500 transition hover:bg-red-500/10 hover:text-red-400"
+                                        aria-label="Remove selected file ${loading && "hidden"}`}
                                     >
                                         <FiX size={18} />
                                     </button>

@@ -9,7 +9,7 @@ async function uploadFile(file) {
     const result = await client.files.upload({
         file,
         fileName: `music_${Date.now()}`,
-        folder: "Spotify/music"
+        folder: "GaanaVerse/music"
     })
 
     return result
