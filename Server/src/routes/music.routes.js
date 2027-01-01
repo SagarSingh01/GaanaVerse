@@ -15,4 +15,6 @@ router.post("/album", authMiddleware.authArtist, musicController.createAlbum)
 
 router.get("/", authMiddleware.auth, musicController.getAllMusics)
 
+router.delete("/delete/:id", authMiddleware.authArtist, musicController.deleteMusic)
+
 module.exports = router

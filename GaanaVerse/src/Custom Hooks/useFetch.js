@@ -4,7 +4,7 @@ import { API } from "../Context Api/AuthContext"
 
 const useFetch = (url) => {
 
-    const [music, setMusic] = useState()
+    const [music, setMusic] = useState([])
     const [loading, setLoading] = useState(false)
     const [error, setError] = useState(false)
     

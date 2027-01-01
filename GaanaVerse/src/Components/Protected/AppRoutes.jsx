@@ -15,6 +15,9 @@ import RoleRoute from './RoleRoute'
 import Overview from '../Artist/Overview'
 import Hero from '../Main/Hero'
 import MusicPlayer from '../Musics/MusicPlayer'
+import Tracks from '../Artist/Tracks'
+import TrackPlayer from '../Artist/TrackPlayer'
+import Analytics from '../Artist/Analytics'
 
 function AppRoutes() {
     return (
@@ -28,6 +31,9 @@ function AppRoutes() {
                     <Route element={<RoleRoute userRole="artist" />}>
                         <Route path='/artist' element={<Overview />} />
                         <Route path='/artist/upload' element={<Upload />} />
+                        <Route path='/artist/track/:id' element={<TrackPlayer />} />
+                        <Route path='/artist/tracks' element={<Tracks />} />
+                        <Route path='/artist/analytics' element={<Analytics />} />
                         <Route path='/artist/profile' element={<Profile />} />
                     </Route>
 

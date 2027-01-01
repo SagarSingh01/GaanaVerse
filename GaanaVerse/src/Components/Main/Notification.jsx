@@ -43,18 +43,6 @@ function Notification() {
 
                 {/* Page Header */}
                 <div className="mb-10">
-
-                    <button
-                        onClick={() => navigate(-1)}
-                        className={`group mb-7 inline-flex items-center gap-2.5 rounded-xl border border-white/10 bg-[#101629] px-4 py-2.5 text-sm font-medium text-zinc-300 shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-x-1 ${theme.border} ${theme.hover}`}
-                    >
-                        <FiArrowLeft
-                            size={17}
-                            className="transition-transform duration-300 group-hover:-translate-x-1"
-                        />
-                        Go Back
-                    </button>
-
                     <div className="flex items-center justify-between gap-4">
                         <div>
                             <h1 className={`bg-linear-to-r ${theme.gradient} bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl`}>

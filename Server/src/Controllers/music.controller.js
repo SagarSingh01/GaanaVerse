@@ -59,4 +59,28 @@ async function getAllMusics(req, res) {
     })
 }
 
-module.exports = { createMusic, createAlbum, getAllMusics }
+async function deleteMusic(req, res) {
+    try {
+        const { id } = req.params
+        const music = await musicModel.findByIdAndDelete(id)
+
+        if(!music) {
+            return res.status(404).json({
+                message: "Music not found"
+            })
+        }
+
+        return res.status(200).json({
+            message: "Music Deleted Successfully",
+            music
+        })
+
+    } catch (err) {
+        console.log(err)
+        return res.status(500).json({
+            message: "Internal server error"
+        })
+    }
+}
+
+module.exports = { createMusic, createAlbum, getAllMusics, deleteMusic }

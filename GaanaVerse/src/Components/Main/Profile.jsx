@@ -113,12 +113,10 @@ function Profile() {
 
         try {
             const res = await API.post("/api/auth/logout");
-
             setUser(null);
             toast.success(
                 res?.data?.message || "Logged out successfully"
             );
-
             navigate("/login", { replace: true });
         } catch (err) {
             toast.error(
@@ -160,14 +158,6 @@ function Profile() {
                             Manage your identity and account information.
                         </p>
                     </div>
-
-                    <button
-                        onClick={() => navigate(-1)}
-                        className="flex shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-[#101629] px-3 py-2.5 text-sm font-semibold text-zinc-300 transition hover:border-white/20 hover:bg-white/5 hover:text-white sm:px-4"
-                    >
-                        <FiArrowLeft size={17} />
-                        <span className="hidden sm:inline">Back</span>
-                    </button>
                 </motion.div>
 
                 {/* PROFILE HERO */}
