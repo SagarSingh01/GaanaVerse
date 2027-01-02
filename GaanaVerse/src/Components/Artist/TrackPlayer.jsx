@@ -33,7 +33,7 @@ function TrackPlayer() {
 
     const changeTrack = useCallback((nextIndex) => {
         if (nextIndex < 0 || nextIndex >= tracks.length) return;
-        navigate(`/artist/tracks/${tracks[nextIndex]._id}`);
+        navigate(`/artist/track/${tracks[nextIndex]._id}`);
     }, [navigate, tracks]);
 
     const playAudio = useCallback(async () => {

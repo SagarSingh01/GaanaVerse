@@ -18,6 +18,7 @@ import MusicPlayer from '../Musics/MusicPlayer'
 import Tracks from '../Artist/Tracks'
 import TrackPlayer from '../Artist/TrackPlayer'
 import Analytics from '../Artist/Analytics'
+import Library from '../Musics/Library'
 
 function AppRoutes() {
     return (
@@ -43,6 +44,7 @@ function AppRoutes() {
                         <Route path='/music/:id' element={<MusicPlayer />} />
                         <Route path='/profile' element={<Profile />} />
                         <Route path='/notifications' element={<Notification />} />
+                        <Route path='/library' element={<Library />} />
                     </Route>
 
                 </Route>
